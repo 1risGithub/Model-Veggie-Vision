@@ -176,7 +176,7 @@ Image → Detect → Bounding Box → Class Label → Confidence Score
 
 ## 👨‍💻 Author
 
-Iris
+Latte
 
 AI Developer / Computer Vision
 
